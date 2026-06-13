@@ -1,0 +1,106 @@
+/* ===========================
+   Prediction Card
+=========================== */
+
+.prediction-card {
+    margin-top: 30px;
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transition: 0.3s ease;
+}
+
+.prediction-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+.prediction-header {
+    background: linear-gradient(90deg, #2563eb, #1d4ed8);
+    color: white;
+    padding: 18px;
+    text-align: center;
+}
+
+.prediction-header h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.prediction-body {
+    padding: 30px;
+    text-align: center;
+}
+
+.prediction-label {
+    color: #666;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.prediction-price {
+    color: #16a34a;
+    font-size: 42px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.prediction-note {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+
+/* ===========================
+   Prediction Table
+=========================== */
+
+.prediction-table-container {
+    margin-top: 35px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.table-title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e3a8a;
+    font-size: 28px;
+}
+
+.prediction-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.prediction-table th {
+    background: #2563eb;
+    color: white;
+    padding: 14px;
+    font-size: 17px;
+}
+
+.prediction-table td {
+    padding: 14px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 16px;
+}
+
+.prediction-table tbody tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+.prediction-table tbody tr:hover {
+    background: #eef4ff;
+    transition: 0.3s;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+}
